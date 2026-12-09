@@ -56,7 +56,15 @@
       "typedRoutes": true
     },
     "extra": {
-      "router": {}
-    }
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1693877d-5aa8-482c-b503-c9aa65d4075e"
+      }
+    },
+    "owner": "shahid-zoro07"
   }
 }
